@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|solutionrelative:Project\\Materiel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|solutionrelative:Project\\Materiel.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|C:\\Users\\user\\source\\repos\\Project\\Project\\Postedetravail.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|solutionrelative:Project\\Postedetravail.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|C:\\Users\\user\\source\\repos\\Project\\Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|solutionrelative:Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|solutionrelative:Project\\Materiel.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|C:\\Users\\user\\source\\repos\\Project\\Project\\Ecran.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A07753B8-5295-4148-BA9B-72502F7C37CA}|Project\\Project.vcxproj|solutionrelative:Project\\Ecran.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +30,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Postedetravail.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Project\\Project\\Postedetravail.h",
+              "RelativeDocumentMoniker": "Project\\Postedetravail.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Project\\Project\\Postedetravail.h",
+              "RelativeToolTip": "Project\\Postedetravail.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-21T13:27:03.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Materiel.cpp",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.cpp",
+              "RelativeDocumentMoniker": "Project\\Materiel.cpp",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.cpp",
+              "RelativeToolTip": "Project\\Materiel.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-21T13:07:33.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Materiel.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.h",
+              "RelativeDocumentMoniker": "Project\\Materiel.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.h",
+              "RelativeToolTip": "Project\\Materiel.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-21T12:35:39.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Project\\Project\\main.cpp",
               "RelativeDocumentMoniker": "Project\\main.cpp",
@@ -35,15 +86,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Materiel.h",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.h",
-              "RelativeDocumentMoniker": "Project\\Materiel.h",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Project\\Project\\Materiel.h",
-              "RelativeToolTip": "Project\\Materiel.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Ecran.h",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Project\\Project\\Ecran.h",
+              "RelativeDocumentMoniker": "Project\\Ecran.h",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Project\\Project\\Ecran.h",
+              "RelativeToolTip": "Project\\Ecran.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-01-21T12:35:39.899Z",
+              "WhenOpened": "2026-01-21T13:09:38.089Z",
               "EditorCaption": ""
             }
           ]
