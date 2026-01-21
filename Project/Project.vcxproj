@@ -127,15 +127,21 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClInclude Include="application.h" />
+    <ClInclude Include="Date.h" />
     <ClInclude Include="Ecran.h" />
     <ClInclude Include="Materiel.h" />
     <ClInclude Include="Postedetravail.h" />
+    <ClInclude Include="Salle.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="application.cpp" />
+    <ClCompile Include="Date.cpp" />
     <ClCompile Include="Ecran.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Materiel.cpp" />
     <ClCompile Include="Postedetravail.cpp" />
+    <ClCompile Include="Salle.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
